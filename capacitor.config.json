@@ -1,0 +1,6 @@
+{
+ "appId": "com.example.dustridge",
+ "appName": "Dust Ridge",
+ "webDir": "www",
+ "android": { "allowMixedContent": false }
+}

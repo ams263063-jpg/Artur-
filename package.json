@@ -1,0 +1,17 @@
+{
+ "name": "dust-ridge",
+ "productName": "Dust Ridge",
+ "version": "3.0.0",
+ "description": "Dust Ridge, a 3D western story game",
+ "main": "main.js",
+ "author": "Dust Ridge",
+ "dependencies": {
+  "three": "0.128.0"
+ },
+ "build": {
+  "appId": "com.example.dustridge",
+  "productName": "Dust Ridge",
+  "files": ["main.js", "index.html", "three.min.js"],
+  "win": { "target": ["portable"] }
+ }
+}
